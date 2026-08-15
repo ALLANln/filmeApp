@@ -97,7 +97,8 @@
 
 /* Botão que alterna o estado "assistido". */
 .cartao-botao {
-  margin-top: auto; /* empurra o botão para a base do cartão */
+  margin-top: auto;
+  /* empurra o botão para a base do cartão */
   padding: 8px 12px;
   border: none;
   border-radius: 6px;
@@ -109,4 +110,33 @@
 
 .cartao-botao:hover {
   background-color: #3048c0;
+}
+
+.cartao-acoes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.cartao-botao-curtir {
+  margin-top: 0;
+  flex: 1;
+}
+
+.cartao-curtidas {
+  min-width: 28px;
+  text-align: center;
+  font-weight: bold;
+  color: #d62828;
+}
+
+.rodape {
+  width: 100%;
+  background-color: rgb(180, 180, 180);
+  text-align: center;
+  padding: 15px 0;
+  bottom: 0;
+  left: 0;
 }
